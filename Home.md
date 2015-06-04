@@ -2,7 +2,8 @@ Welcome to the libaxolotl-windows wiki!
 
 Thanks for your interest in this project. Here are some of the biggest needs I have right now.
 
-* NuGet guru
+*
+    NuGet guru
     I don't know how to package this in NuGet, and haven't had the time to learn how. If someone could run with that and make this available via NuGet for various Windows Universal apps, that would be very helpful.
 * UX guru
     You won't hurt my feelings if you want to start on the mobile app itself in a second repository while I finish up the libaxolotl-windows library. Please read up on the design philosophies of Open Whisper Systems, especially by absorbing their blog posts to understand what kind of tool we're aiming for here. https://whispersystems.org/blog/
