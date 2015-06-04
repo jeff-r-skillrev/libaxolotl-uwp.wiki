@@ -9,3 +9,5 @@ Thanks for your interest in this project. Here are some of the biggest needs I h
 * Windows push notifications
     * At some point, we need to tackle push notifications with this project. That means some modifications to https://github.com/WhisperSystems/TextSecure-Server are going to be necessary. We need to get a certificate setup, figure out how to build and run this server locally for development and testing, etc, etc. This would be another great aspect of the project that someone could run with independently.
 
+##What is being worked on?
+Curve25519 and the axolotl protocol are the main focus right now. After that, unless someone else decides to start, the mobile app will be worked on. Once it is up and going in Beta, push notifications and TextSecure-server modifications will be dealt with.
